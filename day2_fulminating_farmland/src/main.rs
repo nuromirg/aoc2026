@@ -39,6 +39,6 @@ fn main() {
     println!("distance={}", cycles * colors.len() as u32 + current);
     println!(
         "rearranged distance={}",
-        rearranged_cycles * 6 + rearranged_current
+        rearranged_cycles * colors.len() as u32 + rearranged_current
     )
 }
