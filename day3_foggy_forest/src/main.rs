@@ -53,7 +53,10 @@ fn main() {
         }
     }
 
-    println!("vectorized square in total = {}", vectorized_square_count)
+    println!(
+        "vectorized square in total = {}",
+        vectorized_square_count / 4
+    )
 }
 
 fn tree(grid: &[Vec<char>], y: usize, x: usize) -> bool {
